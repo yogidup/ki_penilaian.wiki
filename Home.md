@@ -23,7 +23,17 @@ Menu admin akan menampilkan daftar admin yang tersedia, seluruh admin memiliki h
 ### Divisi
 ![](https://user-images.githubusercontent.com/24633363/61996732-d62d9900-b0c1-11e9-8414-2f3168bd69b4.png)
 Menu divisi akan menampilkan daftar divisi yang tersedia. Halaman divisi memiliki menu sebagai berikut:
-1. Tambah DIvisi: Menu ini berguna untuk menambahkan divisi baru.
+1. Tambah Divisi: Menu ini berguna untuk menambahkan divisi baru.
 1. Kelola Data: Menu ini meliputi beberapa hal seperi perbaharui data hapus divisi.
 
+### Jabatan
+![](https://user-images.githubusercontent.com/24633363/61996761-50f6b400-b0c2-11e9-8cdd-67449cf511ff.png)
+Menu Jabatan akan menampilkan daftar jabatan yang tersedia. Halaman jabatan memiliki menu sebagai berikut:
+1. Tambah Jabatan: Menu ini berguna untuk menambahkan jabatan baru.
+1. Kelola Data: Menu ini meliputi beberapa hal seperi perbaharui data hapus jabatan.
 
+### Aspek Penilaian
+![](https://user-images.githubusercontent.com/24633363/61996792-c19dd080-b0c2-11e9-9bad-025e2f14dda1.png)
+Menu aspek penilaian akan menampilkan daftar jabatan yang tersedia. Halaman aspek penilaian memiliki menu sebagai berikut:
+1. Tambah Aspek Penilaian: Menu ini berguna untuk menambahkan aspek penilaian baru.
+1. Kelola Data: Menu ini meliputi beberapa hal seperi perbaharui data hapus aspek penilaian.

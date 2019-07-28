@@ -1,0 +1,1 @@
+1. Silakan login ke area pengguna https://github.com/yogift/ki_penilaian/wiki/Area-Pengguna
